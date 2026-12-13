@@ -12,5 +12,7 @@ files:
   - tokens.json          # 색(라이트/다크)·타이포·간격·모서리·선 토큰
   - slide-templates.md   # Slides 덱용 견본 28종
   - components/          # 표지·본문·파트 디바이더 미리보기 HTML
+  - INSTALL.md           # 내려받기·설치 안내
+download: ../../downloads/hongs-slide-b-v1.zip
 excluded:
   - fonts/  # G마켓 산스 TTF 3종. 재배포 대신 G마켓 공식 배포처에서 받는다

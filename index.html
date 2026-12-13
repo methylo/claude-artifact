@@ -33,6 +33,11 @@
   .work p { font-size:15px; color:var(--soft); word-break:keep-all; }
   .work .meta { font-size:13px; color:var(--muted); margin-top:4px; }
   .work:hover h2, .work:focus-visible h2 { color:var(--accent-deep); }
+  .item { background:var(--card); display:flex; flex-direction:column; }
+  .actions { display:flex; gap:8px; padding:0 24px 24px; margin-top:auto; }
+  .actions a { font-size:14px; padding:8px 14px; text-decoration:none; border:1px solid var(--ink); color:var(--ink); }
+  .actions a.primary { background:var(--ink); color:var(--bg); }
+  .actions a:hover { border-color:var(--accent-deep); }
   .empty { color:var(--muted); grid-column:1/-1; padding:40px 0; }
   footer { max-width:1120px; margin:0 auto; padding:24px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
   footer a { color:inherit; }
@@ -70,10 +75,16 @@
     t.classList.toggle('alt', b.dataset.cover === '1');
     t.querySelectorAll('.dots button').forEach(x => x.setAttribute('aria-pressed', x === b));
   });
+  function actions(w) {
+    const links = [];
+    if (w.download) links.push(`<a class="primary" href="${esc(w.download)}">ZIP 다운로드</a>`);
+    if (w.install) links.push(`<a href="https://github.com/methylo/claude-artifact/blob/main/${esc(w.install)}">설치 방법</a>`);
+    return links.length ? `<div class="actions">${links.join('')}</div>` : '';
+  }
   function render() {
     const list = works.filter(w => current === 'all' || w.category === current);
     main.innerHTML = list.length ? list.map(w => `
-      <a class="work" href="https://github.com/methylo/claude-artifact/tree/main/${esc(w.path)}">
+      <div class="item"><a class="work" href="https://github.com/methylo/claude-artifact/tree/main/${esc(w.path)}">
         ${thumb(w)}
         <div class="body">
           <span class="cat">${esc(catName[w.category] || w.category)}</span>
@@ -81,7 +92,7 @@
           <p>${esc(w.summary)}</p>
           <span class="meta">${esc(w.published)} · ${esc(w.version)}</span>
         </div>
-      </a>`).join('') : '<p class="empty">아직 발행한 작업물이 없습니다.</p>';
+      </a>${actions(w)}</div>`).join('') : '<p class="empty">아직 발행한 작업물이 없습니다.</p>';
   }
   const tabs = [{id:'all', name:'전체'}, ...data.categories];
   nav.innerHTML = tabs.map(t => `<button type="button" data-id="${t.id}" aria-pressed="${t.id === current}">${esc(t.name)}</button>`).join('');

@@ -16,11 +16,13 @@ Claude에게 "지난 발행 이후 바뀐 디자인 시스템·슬라이드·디
 
 1. 아티팩트에서 직접 만든 파일(README, tokens.json, 견본, 미리보기 HTML)을 작업물 폴더로 옮긴다.
 2. 화면을 캡처해 `previews/`에 PNG로 둔다. 1920×1080 슬라이드는 960×540 기준 2배로 저장한다.
-3. `meta.yml`을 채운다. 수정본이면 `version`을 올리고 `source_updated`를 바꾼다.
+3. `INSTALL.md`(받기·설치 안내)를 쓰거나 고친다.
+4. 작업물 폴더를 `downloads/<이름>-v<버전>.zip`으로 묶는다. 버전이 오르면 새 ZIP을 만들고 옛 ZIP은 지운다.
+5. `meta.yml`을 채운다. 수정본이면 `version`을 올리고 `source_updated`를 바꾼다.
 
 ## 3. 목록 갱신과 커밋
 
-1. `works.json`에 항목을 더하거나 고친다.
+1. `works.json`에 항목을 더하거나 고친다(`download`, `install` 경로 포함).
 2. `CHANGELOG.md` 맨 위에 날짜와 한 줄 기록을 더한다.
 3. README의 발행 작업물 표를 갱신한다.
 4. 커밋 메시지: `publish: <작업물 이름> v<N>`

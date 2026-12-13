@@ -33,7 +33,9 @@
       "covers": [
         "design-systems/hongs-slide-b/previews/ContentSlide.png",
         "design-systems/hongs-slide-b/previews/PartDivider.png"
-      ]
+      ],
+      "download": "https://github.com/methylo/claude-artifact/raw/main/downloads/hongs-slide-b-v1.zip",
+      "install": "design-systems/hongs-slide-b/INSTALL.md"
     }
   ]
 }

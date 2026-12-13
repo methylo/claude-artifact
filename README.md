@@ -23,13 +23,15 @@ design-systems/hongs-slide-b/
   README.md 등      아티팩트에서 직접 만든 원본 파일
 ```
 
+작업물마다 `downloads/<이름>-v<버전>.zip` 내려받기 파일과 `INSTALL.md` 설치 안내를 둔다.
+
 갤러리 목록은 루트의 `works.json`이 정한다. 새 작업물을 올리면 `works.json`에 한 항목, `CHANGELOG.md`에 한 줄을 더한다.
 
 ## 발행 작업물
 
-| 작업물 | 카테고리 | 발행 |
-| --- | --- | --- |
-| [HONGS 슬라이드 B형](design-systems/hongs-slide-b/) | 디자인 시스템 | 2026-12-13 v1 |
+| 작업물 | 카테고리 | 발행 | 받기 |
+| --- | --- | --- | --- |
+| [HONGS 슬라이드 B형](design-systems/hongs-slide-b/) | 디자인 시스템 | 2026-12-13 v1 | [ZIP](downloads/hongs-slide-b-v1.zip) · [설치 방법](design-systems/hongs-slide-b/INSTALL.md) |
 
 ![HONGS 슬라이드 B형 본문 슬라이드](design-systems/hongs-slide-b/previews/ContentSlide.png)
 

@@ -5,7 +5,7 @@ version: v1
 source_updated: 2026-11-30
 summary: 따뜻한 흰 배경, 테라코타 한 색, G마켓 산스 한 가족으로 짜는 강의·특강 슬라이드 디자인 시스템
 tags: [강의, 특강, 슬라이드, 1920x1080, 테라코타]
-cover: previews/ContentSlide.png
+covers: [previews/ContentSlide.png, previews/PartDivider.png]
 previews: [previews/Cover.png, previews/ContentSlide.png, previews/PartDivider.png]
 files:
   - README.md            # 색·글꼴·레이아웃·슬라이드 유형 규칙

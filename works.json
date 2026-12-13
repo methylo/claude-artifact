@@ -22,15 +22,17 @@
       "published": "2026-12-13",
       "version": "v1",
       "path": "design-systems/hongs-slide-b/",
-      "cover": "design-systems/hongs-slide-b/previews/ContentSlide.png",
       "previews": [
-        "design-systems/hongs-slide-b/previews/Cover.png",
-        "design-systems/hongs-slide-b/previews/PartDivider.png"
+        "design-systems/hongs-slide-b/previews/Cover.png"
       ],
       "tags": [
         "강의",
         "슬라이드",
         "테라코타"
+      ],
+      "covers": [
+        "design-systems/hongs-slide-b/previews/ContentSlide.png",
+        "design-systems/hongs-slide-b/previews/PartDivider.png"
       ]
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "categories": [
+    {
+      "id": "design-systems",
+      "name": "디자인 시스템"
+    },
+    {
+      "id": "slide-designs",
+      "name": "슬라이드 디자인"
+    },
+    {
+      "id": "book-illustrations",
+      "name": "책 삽화"
+    }
+  ],
+  "works": [
+    {
+      "id": "hongs-slide-b",
+      "category": "design-systems",
+      "title": "HONGS 슬라이드 B형 (일반 강의)",
+      "summary": "따뜻한 흰 배경, 테라코타 한 색, G마켓 산스 한 가족으로 짜는 강의 슬라이드 디자인 시스템",
+      "published": "2026-12-13",
+      "version": "v1",
+      "path": "design-systems/hongs-slide-b/",
+      "cover": "design-systems/hongs-slide-b/previews/ContentSlide.png",
+      "previews": [
+        "design-systems/hongs-slide-b/previews/Cover.png",
+        "design-systems/hongs-slide-b/previews/PartDivider.png"
+      ],
+      "tags": [
+        "강의",
+        "슬라이드",
+        "테라코타"
+      ]
+    }
+  ]
+}

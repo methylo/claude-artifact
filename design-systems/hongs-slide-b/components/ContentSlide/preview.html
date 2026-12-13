@@ -1,0 +1,35 @@
+<!-- @dsCard group="Slides" height=540 width=960 subtitle="본문 슬라이드 골격 (1920×1080의 1/2 축소)" -->
+<div class="slide">
+  <div class="head">
+    <p class="eyebrow">03&nbsp;&nbsp;&nbsp;강의 소개</p>
+    <h2 class="title">AI는 이미 일하는 방식을 바꾸고 있다</h2>
+  </div>
+  <div class="body">
+    <div class="row"><p class="k">과제 서론</p><p class="ask">“서론 써 줘”</p><p class="arr">▶</p><p class="miss">과제 질문 · 내 관점</p><p class="arr">▶</p><p class="res">어느 과제에도 들어갈 일반론</p></div>
+    <div class="row"><p class="k">참고문헌</p><p class="ask">“논문 5편 찾아 줘”</p><p class="arr">▶</p><p class="miss">읽은 자료 · 검색 결과</p><p class="arr">▶</p><p class="res">없는 논문과 틀린 서지</p></div>
+    <div class="row"><p class="k">발표 대본</p><p class="ask">“대본으로 바꿔 줘”</p><p class="arr">▶</p><p class="miss">내 말투 · 발표 시간</p><p class="arr">▶</p><p class="res">내 말투가 사라진 낭독문</p></div>
+  </div>
+  <p class="concl">문제는 AI를 쓰는 것이 아니라 <span>재료 없이</span> 맡기는 것이다</p>
+  <div class="foot"><p>오프닝 · 글쓰기에서 에이전트까지</p><p>03 / 40</p></div>
+</div>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { margin: 0; background: var(--surface); }
+  .slide { position: relative; width: 960px; height: 540px; background: var(--surface); color: var(--ink); font-family: var(--font-sans); font-weight: 500; padding: 40px 64px 64px; display: flex; flex-direction: column; gap: 16px; }
+  .head { display: flex; flex-direction: column; gap: 8px; }
+  .eyebrow { font-size: 12px; color: var(--accent); }
+  .title { font-size: 28px; font-weight: 700; line-height: 1.2; }
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+  .row { display: grid; grid-template-columns: 100px 1fr 20px 1fr 20px 1fr; gap: 8px; align-items: center; }
+  .row p { font-size: 13px; line-height: 1.4; }
+  .k { font-weight: 700; }
+  .ask { background: var(--card); padding: 11px 12px; }
+  .miss { color: var(--accent-deep); border: 1px dashed var(--accent); padding: 10px 11px; }
+  .res { background: var(--surface-divider); color: var(--ink-soft); padding: 11px 12px; }
+  .arr { color: var(--line-strong); text-align: center; font-size: 12px; }
+  .concl { font-size: 14px; color: var(--ink-soft); border-top: 1px solid var(--ink); padding-top: 12px; }
+  .concl span { color: var(--accent-deep); }
+  .foot { position: absolute; left: 64px; right: 64px; bottom: 32px; display: flex; justify-content: space-between; }
+  .foot p { font-size: 12px; color: var(--subtle); }
+</style>
+<script></script>

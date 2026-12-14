@@ -2,12 +2,9 @@
 
 ## 1. 내려받기
 
-| 방법 | 순서 |
-| --- | --- |
-| ZIP 한 번에 받기(권장) | [hongs-slide-b-v1.zip](https://github.com/methylo/claude-artifact/raw/main/downloads/hongs-slide-b-v1.zip)을 눌러 받고 압축을 푼다 |
-| 저장소 전체 받기 | [저장소 첫 화면](https://github.com/methylo/claude-artifact)에서 초록색 Code 버튼 → Download ZIP → 압축을 풀고 `design-systems/hongs-slide-b` 폴더만 쓴다 |
+[hongs-slide-b-v1.zip](https://github.com/methylo/claude-artifact/raw/main/downloads/hongs-slide-b-v1.zip)을 받는다. 압축은 풀지 않아도 된다.
 
-압축을 풀면 `hongs-slide-b` 폴더 안에 다음 파일이 있다.
+ZIP 안에는 다음 파일이 있다.
 
 | 파일 | 내용 |
 | --- | --- |
@@ -19,19 +16,17 @@
 
 ## 2. 글꼴 준비
 
-이 디자인 시스템은 G마켓 산스 Light·Medium·Bold 세 굵기를 쓴다. 저장소에는 글꼴 파일이 없으므로 따로 받는다.
+이 디자인 시스템은 G마켓 산스 Light·Medium·Bold 세 굵기를 쓴다. ZIP에는 글꼴 파일이 없으므로 따로 받는다.
 
 1. [산돌구름 G마켓 산스 무료 글꼴 페이지](https://www.sandollcloud.com/free-font/15744/Gmarket-Sans)에서 TTF를 받는다.
-2. `hongs-slide-b` 폴더 안에 `fonts` 폴더를 만들고 세 파일을 넣는다.
-3. 파일 이름을 `GmarketSansTTFLight.ttf`, `GmarketSansTTFMedium.ttf`, `GmarketSansTTFBold.ttf`로 맞춘다. 견본이 이 이름으로 글꼴을 찾는다.
+2. 파일 이름을 `GmarketSansTTFLight.ttf`, `GmarketSansTTFMedium.ttf`, `GmarketSansTTFBold.ttf`로 맞춘다. 견본이 이 이름으로 글꼴을 찾는다.
 
 ## 3. Claude에 설치하기
 
 Claude의 디자인 시스템(Design System) 아티팩트로 만들어 두면, 슬라이드 덱을 만들 때 이 규칙을 그대로 불러 쓴다.
 
-1. Claude 새 대화를 연다.
-2. `README.md`, `tokens.json`, `slide-templates.md`, `components` 폴더 안 파일, `fonts` 폴더 안 글꼴 3개를 첨부한다.
-3. 아래 프롬프트를 붙여 넣는다.
+1. Claude 새 대화에 ZIP 파일과 글꼴 3개를 그대로 첨부한다.
+2. 아래 프롬프트를 붙여 넣는다.
 
 ```
 첨부한 파일로 디자인 시스템(Design System) 아티팩트를 만들어 줘.
@@ -42,7 +37,9 @@ Claude의 디자인 시스템(Design System) 아티팩트로 만들어 두면, �
 - 글꼴 3개 → project/fonts/ 아래
 ```
 
-4. 만들어진 디자인 시스템 링크를 열어 표지 카드와 색 견본이 보이면 설치가 끝난 것이다.
+3. 만들어진 디자인 시스템 링크를 열어 표지 카드와 색 견본이 보이면 설치가 끝난 것이다.
+
+ZIP이 열리지 않으면 압축을 풀어 `README.md`, `tokens.json`, `slide-templates.md`, `components` 폴더 안 파일과 글꼴 3개를 첨부하고 같은 프롬프트를 쓴다.
 
 ## 4. 슬라이드 덱에 쓰기
 

@@ -22,7 +22,7 @@ ZIP 안에는 다음 파일이 있다.
 
 ```
 첨부한 파일로 디자인 시스템(Design System) 아티팩트를 만들어 줘.
-이름은 "HONGS 책 - 삽화 스틱맨"으로 해 줘.
+이름은 "삽화 스틱맨 디자인 시스템"으로 해 줘.
 파일 내용은 바꾸지 말고 아래 경로에 그대로 넣어 줘.
 - README.md, tokens.json, BLOG-INLINE.md → project/ 바로 아래
 - components 안 파일 → project/components/<컴포넌트 이름>/ 아래

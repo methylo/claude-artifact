@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" class="aw-cycle" role="img">
+<style>@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Nanum+Pen+Script&amp;family=Noto+Sans+KR:wght@400&amp;display=swap');
+.aw-cycle .s{fill:none;stroke:#111111;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
+.aw-cycle .t{fill:none;stroke:#111111;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.aw-cycle .b{fill:none;stroke:#111111;stroke-width:6.7;stroke-linecap:round;stroke-linejoin:round}
+.aw-cycle .lb{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:40px;fill:#111111;stroke:none}
+.aw-cycle .ls{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:30px;fill:#111111;stroke:none}
+.aw-cycle .nt{font-family:'Nanum Pen Script','Gaegu',cursive;font-size:34px;fill:#444444;stroke:none}
+.aw-cycle .cp{font-family:'Noto Sans KR',sans-serif;font-size:24px;fill:#111111;stroke:none}
+.aw-cycle .dot{fill:#111111;stroke:none}
+.aw-cycle .fl{fill:#eeeeee;stroke:#111111;stroke-width:4.2}
+</style>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff" style="stroke:none"/>
+
+<rect class="s" x="595.0" y="128.0" width="210" height="84" rx="14" style="fill:#ffffff"/><text class="lb" x="700" y="184" text-anchor="middle">만들기</text>
+<rect class="s" x="855.0" y="518.0" width="210" height="84" rx="14" style="fill:#ffffff"/><text class="lb" x="960" y="574" text-anchor="middle">확인하기</text>
+<rect class="s" x="335.0" y="518.0" width="210" height="84" rx="14" style="fill:#ffffff"/><text class="lb" x="440" y="574" text-anchor="middle">고치기</text>
+<line class="s" x1="688" y1="450" x2="686" y2="470"/>
+<line class="s" x1="712" y1="450" x2="714" y2="470"/>
+<line class="s" x1="668" y1="426" x2="648" y2="442"/>
+<line class="s" x1="732" y1="426" x2="752" y2="442"/>
+<circle class="fl" cx="700" cy="420" r="34"/>
+<circle class="dot" cx="690" cy="414" r="3"/><circle class="dot" cx="710" cy="414" r="3"/>
+<path class="s" d="M670,452 L730,452 L724,428 L676,428 Z" style="fill:#ffffff"/>
+<line class="s" x1="660" y1="454" x2="740" y2="454"/>
+<path class="b" d="M810,190 A420,420 0 0 1 945,510"/>
+<polyline class="b" points="936.7,485.4 945,510 961.2,489.7"/>
+<path class="b" d="M850,600 A420,420 0 0 1 550,600"/>
+<polyline class="b" points="571.6,585.6 550,600 573.8,610.4"/>
+<path class="b" d="M430,510 A420,420 0 0 1 590,190"/>
+<polyline class="b" points="572.8,209.5 590,190 564.3,186.1"/>
+<line class="b" x1="1068" y1="540" x2="1150" y2="470"/>
+<polyline class="b" points="1139.3,493.7 1150,470 1124.3,473.8"/>
+<text class="ls" x="1100" y="440" text-anchor="middle">끝 기준</text>
+<rect class="s" x="1155.0" y="428.0" width="210" height="84" rx="14" style="fill:#eeeeee"/><text class="lb" x="1260" y="484" text-anchor="middle">멈추기</text>
+<circle class="s" cx="1480" cy="462" r="20" style="fill:#ffffff"/><circle class="dot" cx="1473" cy="460" r="2.8"/><circle class="dot" cx="1487" cy="460" r="2.8"/>
+<line class="s" x1="1480" y1="482" x2="1480" y2="544"/><polyline class="s" points="1458,600 1480,544 1502,600"/>
+<line class="s" x1="1480" y1="490" x2="1506" y2="528"/><line class="s" x1="1480" y1="490" x2="1446" y2="500"/>
+<circle class="s" cx="1424" cy="490" r="18" style="fill:#ffffff"/><line class="s" x1="1438" y1="500" x2="1446" y2="506"/>
+<text class="nt" x="1470" y="370" text-anchor="middle">돌아와서 확인</text>
+<text class="cp" x="800.0" y="840" text-anchor="middle">한 번 시키는 일이 아니라 기준에 닿을 때까지 도는 일</text>
+</svg>

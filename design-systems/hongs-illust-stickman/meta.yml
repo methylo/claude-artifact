@@ -1,0 +1,21 @@
+title: HONGS 책 - 삽화 스틱맨
+category: design-systems
+published: 2026-12-14
+version: v1
+source_updated: 2026-11-27
+summary: 흰 바탕, 검은 선, 스틱맨 한 명으로 개념 하나를 보여 주는 책·블로그 삽화 디자인 시스템. 블로그 본문 인라인 SVG 방법 포함
+tags: [삽화, 스틱맨, SVG, 블로그, 1600x900]
+covers: [examples/post-24655-stairs.png, previews/StepFlow.png]
+previews: [previews/StickFigure.png, previews/StepFlow.png, previews/Compare.png, previews/Cycle.png, examples/blog-template.png]
+files:
+  - README.md          # 원칙·캐릭터·글자·구도 14종·요청 틀
+  - tokens.json        # 색·글자·간격·모서리·선 굵기·캐릭터 비율 토큰
+  - components/        # 구도·캐릭터 15종 README와 미리보기 HTML
+  - BLOG-INLINE.md     # 블로그 본문에 인라인 SVG로 넣는 법(1600 기준표, 깨지지 않게 하는 네 가지, 요청문)
+  - examples/          # 빈 틀(blog-template.svg)과 sshong.com 글에 넣은 삽화 5장(SVG·PNG)
+  - previews/          # 컴포넌트 미리보기 PNG
+  - INSTALL.md         # 내려받기·설치 안내
+download: ../../downloads/hongs-illust-stickman-v1.zip
+excluded:
+  - design-system.json  # 아티팩트 내부 설정 파일(작성자 기록 포함)
+  - fonts/              # Gaegu·Nanum Pen Script·Noto Sans KR은 Google Fonts에서 부른다

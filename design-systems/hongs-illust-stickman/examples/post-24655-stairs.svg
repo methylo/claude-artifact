@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" class="aw-stairs" role="img">
+<style>@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Nanum+Pen+Script&amp;family=Noto+Sans+KR:wght@400&amp;display=swap');
+.aw-stairs .s{fill:none;stroke:#111111;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
+.aw-stairs .t{fill:none;stroke:#111111;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.aw-stairs .b{fill:none;stroke:#111111;stroke-width:6.7;stroke-linecap:round;stroke-linejoin:round}
+.aw-stairs .lb{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:40px;fill:#111111;stroke:none}
+.aw-stairs .ls{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:30px;fill:#111111;stroke:none}
+.aw-stairs .nt{font-family:'Nanum Pen Script','Gaegu',cursive;font-size:34px;fill:#444444;stroke:none}
+.aw-stairs .cp{font-family:'Noto Sans KR',sans-serif;font-size:24px;fill:#111111;stroke:none}
+.aw-stairs .dot{fill:#111111;stroke:none}
+.aw-stairs .fl{fill:#eeeeee;stroke:#111111;stroke-width:4.2}
+</style>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff" style="stroke:none"/>
+
+<polygon class="s" points="140,720 140,590 460,590 460,460 780,460 780,330 1100,330 1100,200 1420,200 1420,720"/>
+<line class="t" x1="460" y1="590" x2="460" y2="720"/>
+<line class="t" x1="780" y1="460" x2="780" y2="720"/>
+<line class="t" x1="1100" y1="330" x2="1100" y2="720"/>
+<text class="lb" x="300.0" y="660" text-anchor="middle">대화창</text>
+<rect class="s" x="170" y="460" width="110" height="110" rx="12" style="fill:#ffffff"/>
+<path class="s" d="M195,493 h60 a8,8 0 0 1 8,8 v28 a8,8 0 0 1 -8,8 h-34 l-16,14 v-14 h-10 a8,8 0 0 1 -8,-8 v-28 a8,8 0 0 1 8,-8 z"/>
+<text class="lb" x="620.0" y="530" text-anchor="middle">내 폴더</text>
+<rect class="s" x="490" y="330" width="110" height="110" rx="12" style="fill:#ffffff"/>
+<path class="s" d="M511,365 h22 l8,9 h38 v42 h-68 z"/>
+<text class="lb" x="940.0" y="400" text-anchor="middle">내 서버</text>
+<rect class="s" x="810" y="200" width="110" height="110" rx="12" style="fill:#ffffff"/>
+<rect class="s" x="835" y="225" width="60" height="26" rx="4"/>
+<rect class="s" x="835" y="259" width="60" height="26" rx="4"/>
+<circle class="dot" cx="847" cy="238" r="3.5"/><circle class="dot" cx="847" cy="272" r="3.5"/>
+<line class="t" x1="861" y1="238" x2="885" y2="238"/><line class="t" x1="861" y1="272" x2="885" y2="272"/>
+<text class="lb" x="1260.0" y="270" text-anchor="middle">클라우드</text>
+<rect class="s" x="1130" y="70" width="110" height="110" rx="12" style="fill:#ffffff"/>
+<path class="s" d="M1149,143 a18,18 0 0 1 2,-35 a24,24 0 0 1 44,-8 a18,18 0 0 1 28,18 a14,14 0 0 1 -4,25 z"/>
+<circle class="s" cx="375" cy="452" r="20" style="fill:#ffffff"/>
+<circle class="dot" cx="368" cy="450" r="2.8"/><circle class="dot" cx="382" cy="450" r="2.8"/>
+<line class="s" x1="375" y1="472" x2="375" y2="534"/>
+<polyline class="s" points="345,590 375,534 407,590"/>
+<polyline class="s" points="347,524 375,480 405,520"/>
+<line class="s" x1="1318" y1="180" x2="1316" y2="200"/>
+<line class="s" x1="1342" y1="180" x2="1344" y2="200"/>
+<line class="s" x1="1298" y1="156" x2="1278" y2="172"/>
+<line class="s" x1="1362" y1="156" x2="1382" y2="172"/>
+<circle class="fl" cx="1330" cy="150" r="34"/>
+<circle class="dot" cx="1320" cy="144" r="3"/><circle class="dot" cx="1340" cy="144" r="3"/>
+<path class="s" d="M1300,182 L1360,182 L1354,158 L1306,158 Z" style="fill:#ffffff"/>
+<line class="s" x1="1290" y1="184" x2="1370" y2="184"/>
+<text class="nt" x="970" y="180" text-anchor="middle">맥미니까지 생각했다</text>
+<text class="cp" x="800.0" y="840" text-anchor="middle">AI가 일하는 자리는 화면 밖으로 넓어졌다</text>
+</svg>

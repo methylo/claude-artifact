@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" class="aw-chain" role="img">
+<style>@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Nanum+Pen+Script&amp;family=Noto+Sans+KR:wght@400&amp;display=swap');
+.aw-chain .s{fill:none;stroke:#111111;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
+.aw-chain .t{fill:none;stroke:#111111;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.aw-chain .b{fill:none;stroke:#111111;stroke-width:6.7;stroke-linecap:round;stroke-linejoin:round}
+.aw-chain .lb{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:40px;fill:#111111;stroke:none}
+.aw-chain .ls{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:30px;fill:#111111;stroke:none}
+.aw-chain .nt{font-family:'Nanum Pen Script','Gaegu',cursive;font-size:34px;fill:#444444;stroke:none}
+.aw-chain .cp{font-family:'Noto Sans KR',sans-serif;font-size:24px;fill:#111111;stroke:none}
+.aw-chain .dot{fill:#111111;stroke:none}
+.aw-chain .fl{fill:#eeeeee;stroke:#111111;stroke-width:4.2}
+</style>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff" style="stroke:none"/>
+
+<circle class="s" cx="250" cy="422" r="20" style="fill:#ffffff"/>
+<circle class="dot" cx="243" cy="420" r="2.8"/><circle class="dot" cx="257" cy="420" r="2.8"/>
+<line class="s" x1="250" y1="442" x2="250" y2="504"/>
+<polyline class="s" points="228,560 250,504 272,560"/>
+<line class="s" x1="250" y1="450" x2="306" y2="428"/>
+<line class="s" x1="250" y1="450" x2="224" y2="486"/>
+<rect class="s" x="208" y="480" width="20" height="34" rx="4" style="fill:#ffffff"/>
+<rect class="s" x="300" y="546" width="80" height="14" rx="3" style="fill:#ffffff"/>
+<text class="lb" x="250" y="620" text-anchor="middle">맡기기</text>
+<text class="nt" x="250" y="360" text-anchor="middle">노트북은 닫혀 있다</text>
+<g transform="translate(800,140) scale(1.3) translate(-800,-140)"><path class="s" d="M764,158 a18,18 0 0 1 2,-35 a24,24 0 0 1 44,-8 a18,18 0 0 1 28,18 a14,14 0 0 1 -4,25 z"/></g>
+<line class="s" x1="788" y1="310" x2="786" y2="330"/>
+<line class="s" x1="812" y1="310" x2="814" y2="330"/>
+<line class="s" x1="768" y1="286" x2="748" y2="302"/>
+<line class="s" x1="832" y1="286" x2="852" y2="302"/>
+<circle class="fl" cx="800" cy="280" r="34"/>
+<circle class="dot" cx="790" cy="274" r="3"/><circle class="dot" cx="810" cy="274" r="3"/>
+<path class="s" d="M770,312 L830,312 L824,288 L776,288 Z" style="fill:#ffffff"/>
+<line class="s" x1="760" y1="314" x2="840" y2="314"/>
+<text class="ls" x="800" y="362" text-anchor="middle">스레드 1</text>
+<line class="t" x1="330" y1="450" x2="735" y2="280"/>
+<polyline class="t" points="727.5,289.4 735,280 723.1,278.8"/>
+<line class="t" x1="865" y1="280" x2="1180" y2="450"/>
+<line class="s" x1="788" y1="470" x2="786" y2="490"/>
+<line class="s" x1="812" y1="470" x2="814" y2="490"/>
+<line class="s" x1="768" y1="446" x2="748" y2="462"/>
+<line class="s" x1="832" y1="446" x2="852" y2="462"/>
+<circle class="fl" cx="800" cy="440" r="34"/>
+<circle class="dot" cx="790" cy="434" r="3"/><circle class="dot" cx="810" cy="434" r="3"/>
+<path class="s" d="M770,472 L830,472 L824,448 L776,448 Z" style="fill:#ffffff"/>
+<line class="s" x1="760" y1="474" x2="840" y2="474"/>
+<text class="ls" x="800" y="522" text-anchor="middle">스레드 2</text>
+<line class="t" x1="330" y1="450" x2="735" y2="440"/>
+<polyline class="t" points="724.6,446.0 735,440 724.3,434.5"/>
+<line class="t" x1="865" y1="440" x2="1180" y2="450"/>
+<line class="s" x1="788" y1="630" x2="786" y2="650"/>
+<line class="s" x1="812" y1="630" x2="814" y2="650"/>
+<line class="s" x1="768" y1="606" x2="748" y2="622"/>
+<line class="s" x1="832" y1="606" x2="852" y2="622"/>
+<circle class="fl" cx="800" cy="600" r="34"/>
+<circle class="dot" cx="790" cy="594" r="3"/><circle class="dot" cx="810" cy="594" r="3"/>
+<path class="s" d="M770,632 L830,632 L824,608 L776,608 Z" style="fill:#ffffff"/>
+<line class="s" x1="760" y1="634" x2="840" y2="634"/>
+<text class="ls" x="800" y="682" text-anchor="middle">스레드 3</text>
+<line class="t" x1="330" y1="450" x2="735" y2="600"/>
+<polyline class="t" points="723.1,601.7 735,600 727.1,590.9"/>
+<line class="t" x1="865" y1="600" x2="1180" y2="450"/>
+<line class="t" x1="1180" y1="450" x2="1290" y2="450"/>
+<polyline class="t" points="1279.5,455.8 1290,450 1279.5,444.2"/>
+<circle class="s" cx="1360" cy="422" r="20" style="fill:#ffffff"/>
+<circle class="dot" cx="1353" cy="420" r="2.8"/><circle class="dot" cx="1367" cy="420" r="2.8"/>
+<line class="s" x1="1360" y1="442" x2="1360" y2="504"/>
+<polyline class="s" points="1338,560 1360,504 1382,560"/>
+<polyline class="s" points="1330,486 1360,450 1390,480"/>
+<rect class="s" x="1378" y="454" width="46" height="60" rx="4" style="fill:#ffffff"/>
+<line class="t" x1="1387" y1="470" x2="1415" y2="470"/>
+<line class="t" x1="1387" y1="483" x2="1415" y2="483"/>
+<line class="t" x1="1387" y1="496" x2="1415" y2="496"/>
+<text class="lb" x="1360" y="620" text-anchor="middle">다듬기</text>
+<text class="cp" x="800.0" y="840" text-anchor="middle">맡긴 일은 클라우드에서 나눠 돌고 결과는 한곳에 모인다</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" class="ill-sample" role="img" aria-label="메모 한 줄이 초안과 완성본으로 이어지는 세 단계">
+<style>@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Nanum+Pen+Script&amp;family=Noto+Sans+KR:wght@400&amp;display=swap');
+.ill-sample .s{fill:none;stroke:#111111;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
+.ill-sample .t{fill:none;stroke:#111111;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.ill-sample .b{fill:none;stroke:#111111;stroke-width:6.7;stroke-linecap:round;stroke-linejoin:round}
+.ill-sample .lb{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:40px;fill:#111111;stroke:none}
+.ill-sample .ls{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:28px;fill:#111111;stroke:none}
+.ill-sample .nt{font-family:'Nanum Pen Script','Gaegu',cursive;font-size:32px;fill:#444444;stroke:none}
+.ill-sample .cp{font-family:'Noto Sans KR',sans-serif;font-size:24px;fill:#111111;stroke:none}
+.ill-sample .dot{fill:#111111;stroke:none}
+.ill-sample .fl{fill:#eeeeee;stroke:#111111;stroke-width:4.2}
+.ill-sample .wh{fill:#ffffff;stroke:#111111;stroke-width:4.2}
+</style>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff" style="stroke:none"/>
+
+<g transform="translate(110,-10)">
+<!-- 1 메모 -->
+<text class="ls" x="300" y="268">1</text>
+<rect class="wh" x="300" y="280" width="220" height="200" rx="12"/>
+<path class="s" d="M370 330 h70 l20 20 v80 h-90 Z M440 330 v20 h20"/>
+<line class="t" x1="385" y1="370" x2="440" y2="370"/>
+<text class="lb" text-anchor="middle" x="410" y="540">메모</text>
+
+<path class="b" d="M560 380 L680 380 M660 362 L680 380 L660 398"/>
+
+<!-- 2 초안 -->
+<text class="ls" x="720" y="268">2</text>
+<rect class="wh" x="720" y="280" width="220" height="200" rx="12"/>
+<path class="s" d="M790 320 h70 l20 20 v100 h-90 Z M860 320 v20 h20"/>
+<line class="t" x1="805" y1="360" x2="865" y2="360"/>
+<line class="t" x1="805" y1="380" x2="865" y2="380"/>
+<line class="t" x1="805" y1="400" x2="850" y2="400"/>
+<text class="lb" text-anchor="middle" x="830" y="540">초안</text>
+
+<path class="b" d="M980 380 L1100 380 M1080 362 L1100 380 L1080 398"/>
+
+<!-- 3 완성 (강조 한 곳) -->
+<text class="ls" x="1140" y="268">3</text>
+<rect class="fl" x="1140" y="280" width="220" height="200" rx="12"/>
+<rect class="wh" x="1215" y="335" width="70" height="70" rx="6"/>
+<path class="s" d="M1232 370 l14 16 l24 -30"/>
+<text class="lb" text-anchor="middle" x="1250" y="540">완성</text>
+
+</g>
+<!-- 스틱맨: 머리 지름 40(48×0.83), 키 158 -->
+<g transform="translate(215,330)">
+<circle class="wh" cx="0" cy="0" r="20"/>
+<circle class="dot" cx="-7" cy="-2" r="2.6"/><circle class="dot" cx="7" cy="-2" r="2.6"/>
+<line class="s" x1="0" y1="20" x2="0" y2="88"/>
+<polyline class="s" points="-22,138 0,88 22,138"/>
+<polyline class="s" points="0,32 50,30 100,20"/>
+<polyline class="s" points="0,32 -28,64"/>
+</g>
+<text class="nt" x="110" y="540">한 줄이면 시작된다</text>
+
+<text class="cp" text-anchor="middle" x="800" y="680">메모 한 줄이 완성본이 되는 세 단계</text>
+</svg>

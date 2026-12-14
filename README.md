@@ -31,6 +31,7 @@ design-systems/hongs-slide-b/
 
 | 작업물 | 카테고리 | 발행 | 받기 |
 | --- | --- | --- | --- |
+| [HONGS 책 - 삽화 스틱맨](design-systems/hongs-illust-stickman/) | 디자인 시스템 | 2026-12-14 v1 | [ZIP](downloads/hongs-illust-stickman-v1.zip) · [설치 방법](design-systems/hongs-illust-stickman/INSTALL.md) · [블로그에 넣기](design-systems/hongs-illust-stickman/BLOG-INLINE.md) |
 | [HONGS 슬라이드 B형](design-systems/hongs-slide-b/) | 디자인 시스템 | 2026-12-13 v1 | [ZIP](downloads/hongs-slide-b-v1.zip) · [설치 방법](design-systems/hongs-slide-b/INSTALL.md) |
 
 ![HONGS 슬라이드 B형 본문 슬라이드](design-systems/hongs-slide-b/previews/ContentSlide.png)

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" class="sp2" role="img" aria-label="블로그10배를 부르면 스킬이 단계별 호출 프롬프트를 만들고, 고칠 일이 생기면 스킬을 고치는 흐름">
+<style>@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Nanum+Pen+Script&amp;family=Noto+Sans+KR:wght@400&amp;display=swap');
+.sp2 .s{fill:none;stroke:#111111;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
+.sp2 .t{fill:none;stroke:#111111;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sp2 .d{fill:none;stroke:#111111;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:8 9}
+.sp2 .lb{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:42px;fill:#111111;stroke:none}
+.sp2 .ls{font-family:'Gaegu','Nanum Pen Script',cursive;font-weight:700;font-size:31px;fill:#111111;stroke:none}
+.sp2 .nt{font-family:'Nanum Pen Script','Gaegu',cursive;font-size:36px;fill:#444444;stroke:none}
+.sp2 .cp{font-family:'Noto Sans KR',sans-serif;font-size:26px;fill:#111111;stroke:none}
+.sp2 .dot{fill:#111111;stroke:none}
+.sp2 .fl{fill:#eeeeee;stroke:#111111;stroke-width:4.2}
+.sp2 .wh{fill:#ffffff;stroke:#111111;stroke-width:4.2}
+</style>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff" style="stroke:none"/>
+<path class="wh" d="M80,150 L300,150 Q318,150 318,168 L318,222 Q318,240 300,240 L210,240 L190,272 L182,240 L80,240 Q62,240 62,222 L62,168 Q62,150 80,150 Z"/>
+<text class="ls" x="190" y="206" text-anchor="middle">「블로그10배」</text>
+<circle class="wh" cx="190" cy="330" r="22"/>
+<circle class="dot" cx="182" cy="328" r="2.8"/><circle class="dot" cx="198" cy="328" r="2.8"/>
+<line class="s" x1="190" y1="352" x2="190" y2="422"/>
+<polyline class="s" points="166,486 190,422 214,486"/>
+<polyline class="s" points="190,360 156,390"/>
+<polyline class="s" points="190,360 224,390"/>
+<line class="t" x1="260" y1="390" x2="430" y2="390"/><polyline class="t" points="417.4,396.1 430,390 417.4,383.9"/>
+<path class="fl" d="M450,250 L540,250 L565,275 L800,275 L800,540 L450,540 Z"/>
+<text class="lb" x="625" y="240" text-anchor="middle">스킬</text>
+<text class="ls" x="625" y="345" text-anchor="middle">설계 · 초안</text>
+<text class="ls" x="625" y="407" text-anchor="middle">수정 메모 · 사실 확인</text>
+<text class="ls" x="625" y="469" text-anchor="middle">제목 · 인트로와 결말</text>
+<line class="t" x1="820" y1="390" x2="960" y2="390"/><polyline class="t" points="947.4,396.1 960,390 947.4,383.9"/>
+<rect class="wh" x="990" y="290" width="200" height="170" rx="8"/>
+<rect class="wh" x="1012" y="312" width="200" height="170" rx="8"/>
+<rect class="wh" x="1034" y="334" width="200" height="170" rx="8"/>
+<line class="t" x1="1060" y1="362" x2="1210" y2="362"/>
+<line class="t" x1="1060" y1="382" x2="1210" y2="382"/>
+<line class="t" x1="1060" y1="402" x2="1180" y2="402"/>
+<line class="t" x1="1060" y1="422" x2="1210" y2="422"/>
+<line class="t" x1="1060" y1="442" x2="1210" y2="442"/>
+<text class="lb" x="1130" y="560" text-anchor="middle">호출 프롬프트</text>
+<line class="t" x1="1270" y1="390" x2="1360" y2="390"/><polyline class="t" points="1347.4,396.1 1360,390 1347.4,383.9"/>
+<circle class="wh" cx="1440" cy="330" r="22"/>
+<circle class="dot" cx="1432" cy="328" r="2.8"/><circle class="dot" cx="1448" cy="328" r="2.8"/>
+<line class="s" x1="1440" y1="352" x2="1440" y2="422"/>
+<polyline class="s" points="1416,486 1440,422 1464,486"/>
+<polyline class="s" points="1440,360 1400,380"/>
+<polyline class="s" points="1440,360 1480,380"/>
+<text class="ls" x="1440" y="560" text-anchor="middle">단계마다 담당 스킬</text>
+<path class="d" d="M1130,590 C1100,720 700,730 640,600"/>
+<polyline class="t" points="628,614 638,596 654,608"/>
+<text class="nt" x="890" y="740" text-anchor="middle">프롬프트를 하나씩 고치지 않고 스킬을 고칩니다</text>
+<text class="cp" x="800" y="850" text-anchor="middle">자주 만들고 고치는 프롬프트는 스킬이 만들어 줍니다</text>
+</svg>

@@ -36,6 +36,30 @@
       ],
       "download": "https://github.com/methylo/claude-artifact/raw/main/downloads/hongs-slide-b-v1.zip",
       "install": "design-systems/hongs-slide-b/INSTALL.md"
+    },
+    {
+      "id": "hongs-illust-stickman",
+      "category": "design-systems",
+      "title": "HONGS 책 - 삽화 스틱맨",
+      "summary": "흰 바탕, 검은 선, 스틱맨 한 명으로 개념 하나를 보여 주는 책·블로그 삽화 디자인 시스템. 블로그 본문에 SVG 코드로 넣는 방법 포함",
+      "published": "2026-12-14",
+      "version": "v1",
+      "path": "design-systems/hongs-illust-stickman/",
+      "previews": [
+        "design-systems/hongs-illust-stickman/examples/post-24655-stairs.png"
+      ],
+      "tags": [
+        "삽화",
+        "스틱맨",
+        "SVG",
+        "블로그"
+      ],
+      "covers": [
+        "design-systems/hongs-illust-stickman/examples/post-24655-stairs.png",
+        "design-systems/hongs-illust-stickman/previews/StepFlow.png"
+      ],
+      "download": "https://github.com/methylo/claude-artifact/raw/main/downloads/hongs-illust-stickman-v1.zip",
+      "install": "design-systems/hongs-illust-stickman/INSTALL.md"
     }
   ]
 }
